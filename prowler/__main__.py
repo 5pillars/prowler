@@ -114,11 +114,11 @@ def prowler():
 
     # Save Arguments
     provider = args.provider
-    if provider == "dashboard":
-        from dashboard import DASHBOARD_ARGS
-        from dashboard.__main__ import dashboard
+    # if provider == "dashboard":
+    #     from dashboard import DASHBOARD_ARGS
+    #     from dashboard.__main__ import dashboard
 
-        sys.exit(dashboard.run(**DASHBOARD_ARGS))
+    #     sys.exit(dashboard.run(**DASHBOARD_ARGS))
 
     checks = args.check
     excluded_checks = args.excluded_check

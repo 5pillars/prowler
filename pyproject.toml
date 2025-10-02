@@ -87,8 +87,7 @@ prowler = "prowler.__main__:prowler"
 
 [tool.poetry]
 packages = [
-  {include = "prowler"},
-  {include = "dashboard"}
+  {include = "prowler"}
 ]
 requires-poetry = ">=2.0"
 
